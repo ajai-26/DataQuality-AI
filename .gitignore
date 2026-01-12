@@ -1,0 +1,12 @@
+# Ignore backend secrets and cache
+backend/.env
+backend/__pycache__/
+*.pyc
+
+# Ignore frontend heavy dependencies
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# Ignore system files
+.DS_Store
